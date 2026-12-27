@@ -1,0 +1,30 @@
+/* Dark Theme */
+
+body.dark {
+    background-color: #222;
+    color: white;
+}
+
+body.dark header {
+    background-color: #111;
+    color: white;
+}
+
+body.dark nav {
+    background-color: black;
+}
+
+body.dark nav a {
+    color: white;
+}
+
+body.dark footer {
+    background-color: black;
+    color: white;
+}
+
+body.dark input,
+body.dark select {
+    background-color: #333;
+    color: white;
+}
